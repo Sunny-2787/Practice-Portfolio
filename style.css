@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background-color: #edeff1;
+    color: #000000;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background-color: #4a759b;
+    text-align: center;
+    padding: 15px;
+}
+nav a:hover {
+    background-color: #0be63b;
+    border-radius: 5px;
+}
+
+.home {
+    text-align: center;
+    padding: 50px 20px;
+    min-height: 450px;
+}
+.home img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid #24527a;
+    object-fit: cover;
+}
+
+.home p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+.content {
+    background-color: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.content h2 {
+    color: #183153;
+    border-bottom: 2px solid #f4a261;
+    padding-bottom: 8px;
+}
+
+.content li {
+    padding: 7px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #24527a;
+    color: rgb(243, 243, 243);
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: #f4a261;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #2877b4;
+    color: white;
+}
+
+.project {
+    background-color: #f0f4f8;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.project img {
+    width: 100%;
+    max-width: 500px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.project p {
+    line-height: 1.6;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.options {
+    padding: 10px 0;
+    line-height: 2;
+}
+
+.options input {
+    margin-left: 10px;
+}
+
+
+
+.form-buttons {
+    margin-top: 20px;
+}
+
+button {
+    background-color: #24527a;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #f4a261;
+}
+
+
+
+footer {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

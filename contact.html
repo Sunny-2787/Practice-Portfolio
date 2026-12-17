@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact Me</h1>
+    <p>Feel Free to Get in Touch</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="content">
+
+    <h2>Contact Form</h2>
+
+    <form action="#" method="post">
+
+        <label>Your Name:</label>
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label>Message:</label>
+        <textarea name="message"
+                  placeholder="Write your message"
+                  rows="5"></textarea>
+
+        <label>Select Your Interests:</label>
+
+        <div class="options">
+            <input type="checkbox" name="interest" value="Web Design">
+            Web Design
+
+            <input type="checkbox" name="interest" value="Programming">
+            Programming
+
+            <input type="checkbox" name="interest" value="Database">
+            Database
+        </div>
+
+        <label>Gender:</label>
+
+        <div class="options">
+            <input type="radio" name="gender" value="Male">
+            Male
+
+            <input type="radio" name="gender" value="Female">
+            Female
+
+            <input type="radio" name="gender" value="Other">
+            Other
+        </div>
+
+        <label>Select Department:</label>
+
+        <select name="department">
+            <option value="">Choose Department</option>
+            <option value="CSE">Computer Science</option>
+            <option value="EEE">Electrical Engineering</option>
+            <option value="BBA">Business Administration</option>
+            <option value="English">English</option>
+        </select>
+
+        <div class="form-buttons">
+            <button type="submit">Submit</button>
+
+            <button type="reset">Reset</button>
+
+            <button type="button"
+                    onclick="alert('Thank you for visiting my portfolio!')">
+                Alert
+            </button>
+        </div>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Sunny | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
